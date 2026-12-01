@@ -1,53 +1,42 @@
-ï»¿# ê°Å¸Â§Â­ Integra sua ProfissêÂ£o com IA
+[![arckhe-profissionalai — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-profissionalai/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# 🧭 Integra sua Profissão com IA
 
+Curso aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-profissionalai)** sobre como **integrar a sua profissão com a Inteligência Artificial** — em vez de trocar de carreira, encontrar a versão IA-nativa da que você já tem.
 
-Curso aberto e gratuito do **[ARCKHÉ AI](https://ARCKHÉ AI)** sobre como **integrar a sua profissêÂ£o com a InteligêÂªncia Artificial** ê¢â¬â em vez de trocar de carreira, encontrar a versêÂ£o IA-nativa da que vocêÂª jêÂ¡ tem.
+🔗 **Acesse online:** https://linnoff88-dev.github.io/arckhe-profissionalai/
 
-ê°Å¸ââ **Acesse online:** https://linnoff88-dev.github.io/arckhe-/
+## O que é
 
-## O que êÂ©
+Um curso self-contained (HTML + Tailwind + JS, sem build/backend) no formato ARCKHÉ AI v2, com **camada de aprendizagem**: progresso por tópico/módulo/trilha, marcar como lido, dúvidas, anotações/grifos no texto, painel "minha jornada", export/import da jornada em `.json`, e temas de leitura (escuro/claro/sépia/foco/alto contraste). Funciona offline — basta abrir o `index.html`.
 
-Um curso self-contained (HTML + Tailwind + JS, sem build/backend) no formato ARCKHÉ v2, com **camada de aprendizagem**: progresso por têÂ³pico/mêÂ³dulo/trilha, marcar como lido, dêÂºvidas, anotaêÂ§êÂµes/grifos no texto, painel "minha jornada", export/import da jornada em `.json`, e temas de leitura (escuro/claro/sêÂ©pia/foco/alto contraste). Funciona offline ê¢â¬â basta abrir o `index.html`.
+## Estrutura — 3 trilhas, 12 módulos, 72 tópicos (~7h30)
 
-## Estrutura ê¢â¬â 3 trilhas, 12 mêÂ³dulos, 72 têÂ³picos (~7h30)
-
-- **Trilha 1 êÂ· Fundamentos** (o terreno) ê¢â¬â A Virada (dados de mercado), A EvoluêÂ§êÂ£o da IA, A EvoluêÂ§êÂ£o das ProfissêÂµes, Seja a Pessoa de IA.
-- **Trilha 2 êÂ· Carreiras** (integrar a sua profissêÂ£o) ê¢â¬â DiagnêÂ³stico, Acelere sua ProduêÂ§êÂ£o, Gosto & CritêÂ©rio, Blindagem & MêÂºltiplas Rendas.
-- **Trilha 3 êÂ· AvanêÂ§ado: Especialistas de IA** ê¢â¬â A PirêÂ¢mide da IA (prompt ê¢â â vibe code ê¢â â contexto ê¢â â agentic ê¢â â arquitetura), Engenharia de Contexto & AI-OS, Agentic & Arquitetura de IntenêÂ§êÂ£o, Construa seu Jarvis.
+- **Trilha 1 · Fundamentos** (o terreno) — A Virada (dados de mercado), A Evolução da IA, A Evolução das Profissões, Seja a Pessoa de IA.
+- **Trilha 2 · Carreiras** (integrar a sua profissão) — Diagnóstico, Acelere sua Produção, Gosto & Critério, Blindagem & Múltiplas Rendas.
+- **Trilha 3 · Avançado: Especialistas de IA** — A Pirâmide da IA (prompt → vibe code → contexto → agentic → arquitetura), Engenharia de Contexto & AI-OS, Agentic & Arquitetura de Intenção, Construa seu Jarvis.
 
 ### As 6 habilidades
-1. Seja a pessoa de IA êÂ· 2. Gosto & critêÂ©rio êÂ· 3. Engenharia de contexto êÂ· 4. Velocidade de iteraêÂ§êÂ£o êÂ· 5. Construa seu Jarvis êÂ· 6. Blindagem & mêÂºltiplas rendas.
+1. Seja a pessoa de IA · 2. Gosto & critério · 3. Engenharia de contexto · 4. Velocidade de iteração · 5. Construa seu Jarvis · 6. Blindagem & múltiplas rendas.
 
 ## Baixar / compartilhar
 
-- **Guia de AêÂ§êÂ£o** (uma pêÂ¡gina, imprimêÂ­vel/PDF): [`guia-de-acao.html`](guia-de-acao.html).
-- **Curso completo:** clone o repositêÂ³rio ou baixe o `.zip` pelo GitHub ê¢â¬â abre offline no navegador.
-- **Sua jornada:** exporte em *Minha jornada ê¢â â Exportar* (arquivo `.json`).
+- **Guia de Ação** (uma página, imprimível/PDF): [`guia-de-acao.html`](guia-de-acao.html).
+- **Curso completo:** clone o repositório ou baixe o `.zip` pelo GitHub — abre offline no navegador.
+- **Sua jornada:** exporte em *Minha jornada → Exportar* (arquivo `.json`).
 
 ## Dados e fontes
 
-As estatêÂ­sticas sêÂ£o atribuêÂ­das êÂ s fontes citadas: WEF *Future of Jobs Report 2025*, Stanford *AI Index 2025*, estudo de CEOs da IBM (citado no material-fonte), NBER (2023, produtividade no suporte), GitHub Copilot e BCG/Harvard-Wharton (2023). ConteêÂºdo educacional.
+As estatísticas são atribuídas às fontes citadas: WEF *Future of Jobs Report 2025*, Stanford *AI Index 2025*, estudo de CEOs da IBM (citado no material-fonte), NBER (2023, produtividade no suporte), GitHub Copilot e BCG/Harvard-Wharton (2023). Conteúdo educacional.
 
-## LicenêÂ§a
+## Licença
 
-ConteêÂºdo educacional do ARCKHÉ AI. Sinta-se livre para estudar e compartilhar.
+Conteúdo educacional do ARCKHÉ AI. Sinta-se livre para estudar e compartilhar.
 
-<!-- ARCKHÉ-backlink:v1 -->
+<!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/161-integra-sua-profissao-com-ia/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-profissionalai/cursos/161-integra-sua-profissao-com-ia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-profissionalai/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-profissionalai/cursos/)
+<!-- /arckhe-backlink:v1 -->
