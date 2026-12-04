@@ -36,7 +36,7 @@ Conteúdo educacional do ARCKHÉ AI. Sinta-se livre para estudar e compartilhar.
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-profissionalai/cursos/161-integra-sua-profissao-com-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-profissionalai/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-profissionalai/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-profissionalai/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-profissionalai/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-profissionalai/)
 <!-- /arckhe-backlink:v1 -->
