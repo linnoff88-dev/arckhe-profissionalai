@@ -2,7 +2,7 @@
 
 # 🧭 Integra sua Profissão com IA
 
-Curso aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-profissionalai)** sobre como **integrar a sua profissão com a Inteligência Artificial** — em vez de trocar de carreira, encontrar a versão IA-nativa da que você já tem.
+Curso aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-profissionalai/)** sobre como **integrar a sua profissão com a Inteligência Artificial** — em vez de trocar de carreira, encontrar a versão IA-nativa da que você já tem.
 
 🔗 **Acesse online:** https://linnoff88-dev.github.io/arckhe-profissionalai/
 
